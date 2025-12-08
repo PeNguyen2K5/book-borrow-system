@@ -1,0 +1,25 @@
+/* src/style.css – FILE CHUẨN CHO VUETIFY, ĐÃ SỬA XONG LỖI VỠ GIAO DIỆN */
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Bỏ hết style mặc định của Vite gây lỗi */
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Đảm bảo Vuetify hoạt động đúng */
+.v-application {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.5;
+}
